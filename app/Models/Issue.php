@@ -12,6 +12,8 @@ class Issue extends Model
         'category',
         'location',
         'votes',
-        'status'
+        'status',
+        'photo',
+        'video'
     ];
 }

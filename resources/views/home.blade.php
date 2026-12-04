@@ -1,31 +1,6 @@
 @extends('layouts.app')
 
 @section('content')
-
-<nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
-    <div class="container">
-
-        <a class="navbar-brand fw-bold fs-3" href="/">
-            Community Voice
-        </a>
-
-        <div>
-            <a href="/" class="me-4 text-decoration-none text-dark">
-                Home
-            </a>
-
-            <a href="/issues" class="me-4 text-decoration-none text-dark">
-                Issues
-            </a>
-
-            <a href="/issues/create" class="btn btn-primary">
-                Report Issue
-            </a>
-        </div>
-
-    </div>
-</nav>
-
 <section class="hero">
 
     <div class="container">
@@ -106,7 +81,7 @@
 
                 <div class="stat-card">
 
-                    <h2>325+</h2>
+                    <h2>{{ $resolvedIssues }}</h2>
 
                     <p>Reported Issues</p>
 
@@ -118,7 +93,7 @@
 
                 <div class="stat-card">
 
-                    <h2>120+</h2>
+                    <h2>{{ $resolvedIssues }}</h2>
 
                     <p>Resolved Issues</p>
 
@@ -130,9 +105,9 @@
 
                 <div class="stat-card">
 
-                    <h2>89%</h2>
+                    <h2>{{ $supporters }}</h2>
 
-                    <p>Citizen Satisfaction</p>
+                    <p>Citizen Support Votes</p>
 
                 </div>
 

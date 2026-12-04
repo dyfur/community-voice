@@ -13,9 +13,35 @@
 </head>
 <body>
 
-    @yield('content')
+<nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+    <div class="container">
 
-    <script src="/js/preview.js"></script>
+        <a class="navbar-brand fw-bold fs-3" href="/">
+            Community Voice
+        </a>
+
+        <div class="d-flex gap-3 align-items-center">
+
+            <a href="/" class="text-decoration-none text-dark">
+                Home
+            </a>
+
+            <a href="/issues" class="text-decoration-none text-dark">
+                Issues
+            </a>
+
+            <a href="/issues/create" class="btn btn-primary">
+                Report Issue
+            </a>
+
+        </div>
+
+    </div>
+</nav>
+
+@yield('content')
+
+<script src="/js/preview.js"></script>
 
 </body>
 </html>

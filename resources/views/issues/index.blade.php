@@ -41,22 +41,61 @@
                     </p>
 
                     <p>
-                        📍 {{ $issue->location }}
+                        {{ $issue->location }}
                     </p>
 
                     <p>
-                        🏷️ {{ $issue->category }}
+                        {{ $issue->category }}
                     </p>
 
                     <div class="issue-footer">
 
                         <span class="supporters">
-                            👍 {{ $issue->votes }} Supporters
+                            {{ $issue->votes }} Supporters
                         </span>
 
                         <span class="status">
                             {{ $issue->status }}
                         </span>
+
+                    </div>
+
+                    <div class="action-buttons">
+
+                        <form
+                            action="/issues/{{ $issue->id }}/support"
+                            method="POST">
+
+                            @csrf
+
+                            <button
+                                type="submit"
+                                class="btn btn-primary btn-sm">
+                                Support
+                            </button>
+
+                        </form>
+
+                        <a
+                            href="/issues/{{ $issue->id }}/edit"
+                            class="btn btn-warning btn-sm">
+                             Edit
+                        </a>
+
+                        <form
+                            action="/issues/{{ $issue->id }}"
+                            method="POST">
+
+                            @csrf
+                            @method('DELETE')
+
+                            <button
+                                type="submit"
+                                class="btn btn-danger btn-sm">
+                                🗑 Delete
+                            </button>
+
+                        </form>
 
                     </div>
 

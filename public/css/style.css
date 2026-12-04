@@ -102,40 +102,51 @@ form{
     border-radius:20px;
     box-shadow:0 10px 30px rgba(0,0,0,.08);
 }
-
 .issue-card{
     background:white;
-    border-radius:20px;
-    padding:20px;
-    margin-bottom:20px;
-    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    border-radius:24px;
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:0 8px 25px rgba(15,23,42,.08);
 }
 
 .issue-content{
     display:flex;
-    gap:20px;
+    gap:25px;
 }
 
 .issue-image img{
-    width:140px;
-    height:140px;
+    width:180px;
+    height:180px;
     object-fit:cover;
-    border-radius:12px;
+    border-radius:16px;
 }
 
 .no-image{
-    width:140px;
-    height:140px;
-    background:#EAF4FF;
+    width:180px;
+    height:180px;
+    background:#EDF4FF;
+    border-radius:16px;
     display:flex;
     justify-content:center;
     align-items:center;
-    font-size:40px;
-    border-radius:12px;
+    font-size:50px;
 }
 
 .issue-info{
     flex:1;
+}
+
+.issue-info h3{
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:10px;
+    color:#1E293B;
+}
+
+.issue-info p{
+    color:#64748B;
+    margin-bottom:12px;
 }
 
 .issue-footer{
@@ -147,16 +158,77 @@ form{
 
 .supporters{
     color:#0D47A1;
-    font-weight:600;
+    font-weight:700;
 }
 
 .status{
-    padding:8px 15px;
+    background:#FEF3C7;
+    color:#92400E;
+    padding:8px 14px;
     border-radius:20px;
+    font-size:14px;
     font-weight:600;
 }
 
-.submitted{
-    background:#EAF4FF;
+.action-buttons{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+.action-buttons form{
+    margin:0;
+    padding:0;
+    background:none;
+    box-shadow:none;
+}
+
+.action-btn{
+    background:#F1F5F9;
+    border:none;
+    border-radius:12px;
+    padding:10px 16px;
+    text-decoration:none;
+    color:#334155;
+    font-weight:600;
+    transition:.2s ease;
+}
+
+.action-btn:hover{
+    background:#E2E8F0;
     color:#0D47A1;
+}
+
+.support-btn{
+    background:#DBEAFE;
+    color:#1D4ED8;
+}
+
+.support-btn:hover{
+    background:#BFDBFE;
+}
+
+.edit-btn{
+    background:#FEF3C7;
+    color:#92400E;
+}
+
+.edit-btn:hover{
+    background:#FDE68A;
+}
+
+.delete-btn{
+    background:#FEE2E2;
+    color:#B91C1C;
+}
+
+.delete-btn:hover{
+    background:#FECACA;
+}
+.image-preview-edit{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:16px;
+    border:1px solid #dbe3ea;
 }
