@@ -74,5 +74,6 @@
     </form>
 
 </div>
+<script src="{{ asset('/js/translate.js') }}"></script>
 
 @endsection

@@ -182,5 +182,6 @@
     </div>
 
 </section>
+<script src="{{ asset('js/translate.js') }}"></script>
 
 @endsection
